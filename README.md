@@ -22,7 +22,7 @@
   - точный предварительный расчёт стоимости по формуле API (`basePrice + sum(services) + (busShip && needBus ? busPrice : 0)`).
 - **Оформление предброни и управление заявками (`/bookings`, `/bookings/[bookId]`):**
   - создание предброни (`POST /bookings`) с серверной валидацией `PublicPrebookingSchema`;
-  - список заявок (`POST /bookings/query`) с фильтрацией по датам (конвертация включительной даты UI в полуинтервал `[dateFrom, dateTo)`), статусам 1С, `onlyMy` и лимиту;
+  - список заявок (`POST /bookings/query`) с фильтрацией по датам (конвертация включительной даты UI в полуинтервал `[dateFrom, dateTo)`), статусам, `onlyMy` и лимиту;
   - карточка заявки (`GET /bookings/{bookId}`) с таймером TTL (`ttlPreBookPortal` от `portalPreOrderDate || bookDate`), сверкой расчётной цены с `sumBill`, корректным приоритетом `status` над `portalStatus`, подтверждением (`POST /confirm`), отменой (`POST /cancel`) и скачиванием PDF/ZIP документов (`POST /docs`).
 - **Безопасность:** все запросы к BaikalTrain API и хранение `BAIKALTRAIN_API_KEY` выполняются строго на сервере (Server Components и Route Handlers `/api/*`). Токен не попадает в клиентский бандл.
 
@@ -83,7 +83,7 @@ COOKIE_SECURE=true
 
 ## Структура проекта
 
-- `src/lib/baikaltrain.ts` — серверный клиент BaikalTrain API (обработка HTTP-ошибок прокси и бизнес-ошибок 1С `HTTP 200 + result: 400`).
+- `src/lib/baikaltrain.ts` — серверный клиент BaikalTrain API (обработка ошибок уровня HTTP и бизнес-ошибок `HTTP 200 + result: 400`).
 - `src/lib/auth.ts` — локальные пользователи и HMAC-подписанная `httpOnly`-сессия.
 - `src/lib/pricing.ts` — формула расчёта стоимости (включая `busShip` + `busPrice` и категорию `pens` из `RoundData.prices`).
 - `src/lib/booking-helpers.ts` — расчёт статуса (`status` приоритетнее `portalStatus`), TTL предброни и форматирование дат Иркутска (`Asia/Irkutsk`).

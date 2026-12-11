@@ -108,7 +108,7 @@ function assertBackendOk<T extends BackendResponse>(
   if (payload && typeof payload === 'object' && 'result' in payload) {
     if (payload.result === ResultCode.Error) {
       throw new BaikalTrainApiError(
-        payload.message || 'Операция отклонена системой бронирования (1С)',
+        payload.message || 'Операция отклонена системой бронирования',
         422,
         'business_error',
       )

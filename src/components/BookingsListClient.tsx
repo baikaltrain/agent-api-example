@@ -154,7 +154,7 @@ export function BookingsListClient({
 
           {/* Statuses */}
           <div className="space-y-2 md:col-span-4">
-            <div className="text-sm font-medium text-slate-700">Статусы в 1С</div>
+            <div className="text-sm font-medium text-slate-700">Статусы заявок</div>
             <div className="flex flex-wrap gap-2">
               {BOOKING_STATUSES.map((st) => {
                 const checked = statuses.includes(st)

@@ -208,7 +208,7 @@ export function BookingDetailClient({
               <strong>{formatIrkutskDateTime(booking.tourDate)}</strong> (Иркутск)
             </p>
             <p className="mt-0.5 text-xs text-slate-500">
-              Статус 1С: <code>{booking.status}</code> · Портальный статус:{' '}
+              Статус заявки: <code>{booking.status}</code> · Портальный статус:{' '}
               <code>{booking.portalStatus ?? 'null'}</code> · Создана:{' '}
               {formatIrkutskDateTime(booking.bookDate)}
               {booking.portalEndOrderDate
