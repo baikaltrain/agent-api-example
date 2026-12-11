@@ -1,0 +1,33 @@
+name: Баг в API или песочнице
+description: Сообщить о проблеме в /api/v1 (продакшен или sandbox.baikaltrain.ru)
+labels: ['bug', 'api']
+body:
+  - type: dropdown
+    id: env
+    attributes:
+      label: Окружение
+      options:
+        - Публичная песочница (sandbox.baikaltrain.ru)
+        - Локальная песочница (Docker ghcr.io/baikaltrain/agent-api-sandbox)
+        - Продакшен (portal.baikaltrain.ru/api/v1)
+    validations:
+      required: true
+  - type: input
+    id: endpoint
+    attributes:
+      label: Метод и путь
+      placeholder: 'Например: POST /api/v1/bookings'
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Что произошло и что ожидалось
+      description: Опишите проблему. Не прикладывайте боевой API-ключ (`bt_live_...`) и персональные данные пассажиров.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Пример запроса и ответа (обезличенные)
+      render: json

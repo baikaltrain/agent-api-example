@@ -1,0 +1,34 @@
+{
+  "name": "baikaltrain-agent-api-example",
+  "version": "0.1.0",
+  "description": "Пример партнёрского сайта бронирования туров на Next.js для BaikalTrain Agent API",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baikaltrain/agent-api-example.git"
+  },
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@baikaltrain/agent-api": "^0.3.1",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0"
+  }
+}

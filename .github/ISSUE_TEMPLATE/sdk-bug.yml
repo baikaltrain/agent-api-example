@@ -1,0 +1,22 @@
+name: Баг в пакете @baikaltrain/agent-api или примере
+description: Типы TypeScript, zod-схемы, renderWagonSvg / <Wagon />, или этот пример Next.js
+labels: ['bug', 'sdk']
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версия @baikaltrain/agent-api
+      placeholder: 'Например: 0.3.1'
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание проблемы
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Минимальный пример для воспроизведения
+      render: ts

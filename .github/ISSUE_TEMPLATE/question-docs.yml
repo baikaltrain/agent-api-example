@@ -1,0 +1,15 @@
+name: Вопрос по интеграции или документации
+description: Непонятное место в docs.baikaltrain.ru, OpenAPI, llms.txt или сценарии бронирования
+labels: ['documentation', 'question']
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Страница документации (если применимо)
+      placeholder: 'https://docs.baikaltrain.ru/...'
+  - type: textarea
+    id: question
+    attributes:
+      label: Вопрос или предложение по улучшению
+    validations:
+      required: true

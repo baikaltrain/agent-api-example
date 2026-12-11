@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Official @baikaltrain/agent-api Wagon SVG responsive & interactive styles */
+.carriage__vagon {
+  width: 100%;
+  height: auto;
+  display: block;
+  user-select: none;
+}
+
+.carriage__vagon .seat[data-selectable="true"] {
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+
+.carriage__vagon .seat[data-selectable="true"]:hover {
+  filter: drop-shadow(0 0 2px rgba(14, 165, 233, 0.7));
+}
+
+.carriage__vagon .seat__label {
+  font-weight: 600;
+  pointer-events: none;
+}

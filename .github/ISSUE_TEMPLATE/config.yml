@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Документация BaikalTrain Agent API
+    url: https://docs.baikaltrain.ru/
+    about: Полное описание эндпоинтов, схем, песочницы, OpenAPI 3.1 и llms.txt.
+  - name: Пакет @baikaltrain/agent-api на npm
+    url: https://www.npmjs.com/package/@baikaltrain/agent-api
+    about: TypeScript-типы, zod-схемы, enum'ы, renderWagonSvg() и React-компонент <Wagon />.
